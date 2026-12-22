@@ -5,10 +5,17 @@
 set -e
 export PYTHONUNBUFFERED=1
 
+# test.bash自身の場所（<ws>/src/node_vital_monitor/test）からワークスペースのルートを特定
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+WS_DIR="$(cd "$SCRIPT_DIR/../../.." && pwd)"
+
 # ROS 2本体とビルド済みワークスペースの環境変数を確実に読み込む
 source /opt/ros/jazzy/setup.bash
-if [ -f "install/setup.bash" ]; then
-    source install/setup.bash
+if [ -f "$WS_DIR/install/setup.bash" ]; then
+    source "$WS_DIR/install/setup.bash"
+else
+    echo "ERROR: $WS_DIR/install/setup.bash not found!"
+    exit 1
 fi
 
 cleanup() {
@@ -20,7 +27,6 @@ cleanup() {
         sleep 1
         kill -9 "$LAUNCH_PID" 2>/dev/null || true
     fi
-    # テストスクリプト自身を巻き込まないよう、インストール先の実行ファイルパスのみ指定して終了
     pkill -9 -f "lib/node_vital_monitor/" 2>/dev/null || true
     rm -f /tmp/vital_status.log /tmp/launch.log
 }
