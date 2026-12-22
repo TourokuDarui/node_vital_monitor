@@ -1,1 +1,0 @@
-# node_vital_monitor
