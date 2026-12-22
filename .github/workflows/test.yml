@@ -1,0 +1,40 @@
+name: test
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build_and_test:
+    runs-on: ubuntu-24.04
+    container:
+      image: ros:jazzy
+
+    steps:
+      - name: Checkout repository into ROS 2 workspace
+        uses: actions/checkout@v4
+        with:
+          path: ros2_ws/src/node_vital_monitor
+
+      - name: Install dependencies
+        run: |
+          apt-get update
+          apt-get install -y python3-psutil ros-jazzy-ros2launch
+
+      - name: Build package with colcon
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          cd ros2_ws
+          colcon build --packages-select node_vital_monitor
+
+      - name: Run integration test
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          cd ros2_ws
+          source install/setup.bash
+          chmod +x src/node_vital_monitor/test/test.bash
+          ./src/node_vital_monitor/test/test.bash
