@@ -132,5 +132,3 @@ $cd ~/ros2_ws$ ./src/node_vital_monitor/test/test.bash
 
 * This software package is licensed under the **Apache License 2.0** (see `LICENSE` for details).
 * Copyright (c) 2026 Taisei Yamazaki
-
-```
