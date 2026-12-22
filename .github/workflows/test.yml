@@ -28,8 +28,8 @@ jobs:
         run: |
           source /opt/ros/jazzy/setup.bash
           cd ros2_ws
-          colcon build --packages-select node_vital_monitor
-          ls -la install/
+          colcon list
+          colcon build
 
       - name: Run integration test
         shell: bash
