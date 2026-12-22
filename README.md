@@ -64,7 +64,7 @@ $ sudo apt update
 $ sudo apt install -y python3-psutil ros-jazzy-ros2launch
 $ mkdir -p ~/ros2_ws/src
 $ cd ~/ros2_ws/src
-$ git clone [https://github.com/](https://github.com/)TourokuDarui/node_vital_monitor.git
+$ git clone https://github.com/TourokuDarui/node_vital_monitor.git
 $ cd ~/ros2_ws
 $ source /opt/ros/jazzy/setup.bash
 $ colcon build --packages-select node_vital_monitor
@@ -134,5 +134,3 @@ $cd ~/ros2_ws$ ./src/node_vital_monitor/test/test.bash
 * Copyright (c) 2026 Taisei Yamazaki
 
 ```
-
----
