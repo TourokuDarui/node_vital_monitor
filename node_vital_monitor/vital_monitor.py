@@ -67,12 +67,12 @@ class NodeVitalMonitor(Node):
         self.last_msg_time = now
 
     def reset_callback(self, request, response):
+        self.start_time = self.get_clock().now()
+        self.last_msg_time = None
+        self.current_hz = 0.0
         self.max_delay = 0.0
         self.freeze_count = 0
-        self.is_frozen = False
-        self.last_msg_time = None  # ← この1行を追加（未受信の[WAITING]状態に戻す）
-        if hasattr(self, 'msg_times'):
-            self.msg_times.clear()
+        self.prev_state = 'WAITING'
         response.success = True
         response.message = 'Vital statistics (max_delay, freeze_count) have been reset.'
         return response
