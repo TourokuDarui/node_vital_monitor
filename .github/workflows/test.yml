@@ -29,6 +29,7 @@ jobs:
           source /opt/ros/jazzy/setup.bash
           cd ros2_ws
           colcon build --packages-select node_vital_monitor
+          ls -la install/
 
       - name: Run integration test
         shell: bash
@@ -36,5 +37,6 @@ jobs:
           source /opt/ros/jazzy/setup.bash
           cd ros2_ws
           source install/setup.bash
+          ros2 pkg list | grep node_vital_monitor
           chmod +x src/node_vital_monitor/test/test.bash
           ./src/node_vital_monitor/test/test.bash
