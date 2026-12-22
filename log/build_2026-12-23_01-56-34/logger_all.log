@@ -1,0 +1,93 @@
+[0.430s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'node_vital_monitor']
+[0.430s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['node_vital_monitor'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f29235c66c0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f29235c6390>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f29235c6390>>, mixin_verb=('build',))
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.549s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/taisei/ros2_ws/src/node_vital_monitor'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.616s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_python' and name 'node_vital_monitor'
+[0.616s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.616s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.616s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.616s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.616s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.661s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.661s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.668s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/taisei/ros2_ws/install
+[0.670s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/jazzy
+[0.672s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'cmake_args' from command line to 'None'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'cmake_target' from command line to 'None'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'cmake_clean_cache' from command line to 'False'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'cmake_clean_first' from command line to 'False'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'cmake_force_configure' from command line to 'False'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'ament_cmake_args' from command line to 'None'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'catkin_cmake_args' from command line to 'None'
+[0.818s] Level 5:colcon.colcon_core.verb:set package 'node_vital_monitor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.818s] DEBUG:colcon.colcon_core.verb:Building package 'node_vital_monitor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor', 'merge_install': False, 'path': '/home/taisei/ros2_ws/src/node_vital_monitor', 'symlink_install': False, 'test_result_base': None}
+[0.818s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.820s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.820s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/taisei/ros2_ws/src/node_vital_monitor' with build type 'ament_python'
+[0.820s] Level 1:colcon.colcon_core.shell:create_environment_hook('node_vital_monitor', 'ament_prefix_path')
+[0.830s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/hook/ament_prefix_path.ps1'
+[0.832s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/hook/ament_prefix_path.dsv'
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/hook/ament_prefix_path.sh'
+[0.834s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.834s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.092s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/taisei/ros2_ws/src/node_vital_monitor'
+[1.093s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.093s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.983s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_ext, install_data, sdist, build_py, bdist, init_catalog, install_egg_info, install, dist_info, bdist_wheel, check, symlink_data, install_lib, upload_docs, develop, extract_messages, bdist_egg, clean, editable_wheel, setopt, update_catalog, rotate, upload, test, build_clib, register, install_scripts, build, compile_catalog, bdist_rpm, build_scripts, easy_install, egg_info, alias, bdist_dumb, install_headers, saveopts
+[1.986s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/taisei/ros2_ws/src/node_vital_monitor': PYTHONPATH=/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/node_vital_monitor build --build-base /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build install --record /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/install.log --install-scripts $base/lib/node_vital_monitor --single-version-externally-managed install_data
+[2.473s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/taisei/ros2_ws/src/node_vital_monitor' returned '0': PYTHONPATH=/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/node_vital_monitor build --build-base /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build install --record /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/install.log --install-scripts $base/lib/node_vital_monitor --single-version-externally-managed install_data
+[2.484s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor' for CMake module files
+[2.484s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor' for CMake config files
+[2.485s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib'
+[2.485s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/bin'
+[2.485s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/pkgconfig/node_vital_monitor.pc'
+[2.485s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages'
+[2.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('node_vital_monitor', 'pythonpath')
+[2.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/hook/pythonpath.ps1'
+[2.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/hook/pythonpath.dsv'
+[2.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/hook/pythonpath.sh'
+[2.488s] Level 1:colcon.colcon_core.environment:checking '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/bin'
+[2.488s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(node_vital_monitor)
+[2.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/package.ps1'
+[2.490s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/package.dsv'
+[2.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/package.sh'
+[2.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/package.bash'
+[2.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/package.zsh'
+[2.494s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/colcon-core/packages/node_vital_monitor)
+[2.496s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.496s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.496s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.496s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.547s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[2.547s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.547s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.547s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.555s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[2.555s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.555s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/taisei/ros2_ws/src/node_vital_monitor/install/local_setup.ps1'
+[2.556s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/taisei/ros2_ws/src/node_vital_monitor/install/_local_setup_util_ps1.py'
+[2.558s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/taisei/ros2_ws/src/node_vital_monitor/install/setup.ps1'
+[2.558s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/taisei/ros2_ws/src/node_vital_monitor/install/local_setup.sh'
+[2.559s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/taisei/ros2_ws/src/node_vital_monitor/install/_local_setup_util_sh.py'
+[2.560s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/taisei/ros2_ws/src/node_vital_monitor/install/setup.sh'
+[2.561s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/taisei/ros2_ws/src/node_vital_monitor/install/local_setup.bash'
+[2.561s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/taisei/ros2_ws/src/node_vital_monitor/install/setup.bash'
+[2.562s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/taisei/ros2_ws/src/node_vital_monitor/install/local_setup.zsh'
+[2.563s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/taisei/ros2_ws/src/node_vital_monitor/install/setup.zsh'

@@ -1,0 +1,3 @@
+[console_scripts]
+dummy_heavy_node = node_vital_monitor.dummy_heavy_node:main
+vital_monitor = node_vital_monitor.vital_monitor:main

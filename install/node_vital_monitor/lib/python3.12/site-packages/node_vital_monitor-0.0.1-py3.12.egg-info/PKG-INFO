@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: node-vital-monitor
+Version: 0.0.1
+Summary: Monitor ROS 2 node heartbeat, processing delay, and system load
+Maintainer: Taisei Yamazaki
+Maintainer-email: user@example.com
+License: BSD-3-Clause
+License-File: LICENSE

@@ -1,0 +1,42 @@
+running egg_info
+creating build/node_vital_monitor/node_vital_monitor.egg-info
+writing build/node_vital_monitor/node_vital_monitor.egg-info/PKG-INFO
+writing dependency_links to build/node_vital_monitor/node_vital_monitor.egg-info/dependency_links.txt
+writing entry points to build/node_vital_monitor/node_vital_monitor.egg-info/entry_points.txt
+writing requirements to build/node_vital_monitor/node_vital_monitor.egg-info/requires.txt
+writing top-level names to build/node_vital_monitor/node_vital_monitor.egg-info/top_level.txt
+writing manifest file 'build/node_vital_monitor/node_vital_monitor.egg-info/SOURCES.txt'
+reading manifest file 'build/node_vital_monitor/node_vital_monitor.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'build/node_vital_monitor/node_vital_monitor.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build
+creating /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib
+creating /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+copying node_vital_monitor/vital_monitor.py -> /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+copying node_vital_monitor/dummy_heavy_node.py -> /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+copying node_vital_monitor/__init__.py -> /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+running install
+running install_lib
+creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+copying /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor/vital_monitor.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+copying /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor/dummy_heavy_node.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+copying /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor/__init__.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+byte-compiling /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor/vital_monitor.py to vital_monitor.cpython-312.pyc
+byte-compiling /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor/dummy_heavy_node.py to dummy_heavy_node.cpython-312.pyc
+byte-compiling /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index
+creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index/resource_index
+creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index/resource_index/packages
+copying resource/node_vital_monitor -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index/resource_index/packages
+copying package.xml -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor
+creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/launch
+copying launch/demo.launch.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/launch
+running install_egg_info
+Copying build/node_vital_monitor/node_vital_monitor.egg-info to /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor-0.0.1-py3.12.egg-info
+running install_scripts
+Installing dummy_heavy_node script to /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/node_vital_monitor
+Installing vital_monitor script to /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/node_vital_monitor
+writing list of installed files to '/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/install.log'

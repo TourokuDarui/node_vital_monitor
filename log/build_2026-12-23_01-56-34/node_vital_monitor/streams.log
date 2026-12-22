@@ -1,0 +1,44 @@
+[1.165s] Invoking command in '/home/taisei/ros2_ws/src/node_vital_monitor': PYTHONPATH=/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/node_vital_monitor build --build-base /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build install --record /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/install.log --install-scripts $base/lib/node_vital_monitor --single-version-externally-managed install_data
+[1.413s] running egg_info
+[1.413s] creating build/node_vital_monitor/node_vital_monitor.egg-info
+[1.430s] writing build/node_vital_monitor/node_vital_monitor.egg-info/PKG-INFO
+[1.430s] writing dependency_links to build/node_vital_monitor/node_vital_monitor.egg-info/dependency_links.txt
+[1.430s] writing entry points to build/node_vital_monitor/node_vital_monitor.egg-info/entry_points.txt
+[1.431s] writing requirements to build/node_vital_monitor/node_vital_monitor.egg-info/requires.txt
+[1.431s] writing top-level names to build/node_vital_monitor/node_vital_monitor.egg-info/top_level.txt
+[1.431s] writing manifest file 'build/node_vital_monitor/node_vital_monitor.egg-info/SOURCES.txt'
+[1.467s] reading manifest file 'build/node_vital_monitor/node_vital_monitor.egg-info/SOURCES.txt'
+[1.467s] adding license file 'LICENSE'
+[1.467s] writing manifest file 'build/node_vital_monitor/node_vital_monitor.egg-info/SOURCES.txt'
+[1.468s] running build
+[1.468s] running build_py
+[1.468s] creating /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build
+[1.468s] creating /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib
+[1.468s] creating /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+[1.469s] copying node_vital_monitor/vital_monitor.py -> /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+[1.470s] copying node_vital_monitor/dummy_heavy_node.py -> /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+[1.471s] copying node_vital_monitor/__init__.py -> /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor
+[1.471s] running install
+[1.476s] running install_lib
+[1.493s] creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+[1.494s] copying /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor/vital_monitor.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+[1.494s] copying /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor/dummy_heavy_node.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+[1.495s] copying /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build/lib/node_vital_monitor/__init__.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor
+[1.496s] byte-compiling /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor/vital_monitor.py to vital_monitor.cpython-312.pyc
+[1.499s] byte-compiling /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor/dummy_heavy_node.py to dummy_heavy_node.cpython-312.pyc
+[1.500s] byte-compiling /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor/__init__.py to __init__.cpython-312.pyc
+[1.500s] running install_data
+[1.500s] creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index
+[1.501s] creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index/resource_index
+[1.501s] creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index/resource_index/packages
+[1.501s] copying resource/node_vital_monitor -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/ament_index/resource_index/packages
+[1.502s] copying package.xml -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor
+[1.502s] creating /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/launch
+[1.503s] copying launch/demo.launch.py -> /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/share/node_vital_monitor/launch
+[1.503s] running install_egg_info
+[1.522s] Copying build/node_vital_monitor/node_vital_monitor.egg-info to /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages/node_vital_monitor-0.0.1-py3.12.egg-info
+[1.523s] running install_scripts
+[1.625s] Installing dummy_heavy_node script to /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/node_vital_monitor
+[1.625s] Installing vital_monitor script to /home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/node_vital_monitor
+[1.625s] writing list of installed files to '/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/install.log'
+[1.653s] Invoked command in '/home/taisei/ros2_ws/src/node_vital_monitor' returned '0': PYTHONPATH=/home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/taisei/ros2_ws/src/node_vital_monitor/install/node_vital_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/node_vital_monitor build --build-base /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/build install --record /home/taisei/ros2_ws/src/node_vital_monitor/build/node_vital_monitor/install.log --install-scripts $base/lib/node_vital_monitor --single-version-externally-managed install_data
